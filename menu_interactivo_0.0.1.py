@@ -1,8 +1,4 @@
 #Campo de pruebas nuclear   
- 
-Edad: 28
-Altura: 1.80
-Peso: 72
 
 def mostar_menu():
     print('Menu de Opciones:')
