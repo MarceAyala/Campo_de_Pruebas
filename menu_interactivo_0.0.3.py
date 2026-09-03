@@ -67,16 +67,6 @@ def completar_perfil():
 
 def menu_salud():
 
-    while True:
-            try: 
-                opcion_salud = int(input('Selecciona una opción: '))
-                if opcion_salud < 1 or opcion_salud > 6:
-                    print('Opción no válida. Por favor ingresa una opción válida.')
-                    continue
-                break
-            except ValueError:
-                print('Error: Por favor ingresa un número válido para la opción.')
-
     print('\n======= Menú de Salud ======= ')
     print('1. Peso')  
     print('2. Sueño')
@@ -84,6 +74,16 @@ def menu_salud():
     print('4. Ejercicio')
     print('5. IMC')
     print('6. Volver al menú principal')
+
+    while True:
+        try: 
+            opcion_salud = int(input('Selecciona una opción: '))
+            if opcion_salud < 1 or opcion_salud > 6:
+                print('Opción no válida. Por favor ingresa una opción válida.')
+                continue
+            break
+        except ValueError:
+            print('Error: Por favor ingresa un número válido para la opción.')
 
     if perfil["edad"] <= 0 or perfil["altura"] <= 0 or perfil["peso"] <= 0 or perfil["genero"] not in ['M', 'F']:               #dominar el uso de operadores lógicos para validar que los datos del perfil 
         print('Error: Por favor ingresa tus datos primero en la opción 1 del menú principal.')                                  #sean correctos antes de permitir el acceso al menú de salud
